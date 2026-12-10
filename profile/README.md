@@ -1,14 +1,12 @@
+<p>
 <a href="https://actiondev.es">
   <img src="https://raw.githubusercontent.com/action-development/.github/main/profile/banner.svg" alt="Action Development — Apps, webs y software a medida" width="100%">
 </a>
-
-<br>
+</p>
 
 Diseñamos y desarrollamos **apps para iOS y Android**, **software a medida** y **webs y tiendas online** para empresas. Un solo equipo de principio a fin: diseño, desarrollo, publicación y mantenimiento, sin traspasos ni proveedores sueltos.
 
 [actiondev.es](https://actiondev.es) &nbsp;·&nbsp; [Proyectos](https://actiondev.es/projects) &nbsp;·&nbsp; [Cómo trabajamos](https://actiondev.es/como-trabajamos) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/company/action-development/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/actiondev.es/)
-
-<br>
 
 ## Qué hacemos
 
