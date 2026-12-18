@@ -1,6 +1,6 @@
 <p>
 <a href="https://actiondev.es">
-  <img src="https://raw.githubusercontent.com/action-development/.github/main/profile/banner.svg" alt="Action Development — Apps, webs y software a medida" width="100%">
+  <img src="https://raw.githubusercontent.com/action-development/.github/main/profile/banner.svg" alt="Action Development — Apps, software y webs a medida" width="100%">
 </a>
 </p>
 
