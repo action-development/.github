@@ -24,7 +24,7 @@ Diseñamos y desarrollamos **apps para iOS y Android**, **software a medida** y 
 - **Garantía.** 30 días tras la entrega para corregir sin coste los defectos de programación.
 - **Documentado.** El modelo de datos, las integraciones y las decisiones técnicas quedan por escrito.
 
-Los repositorios de esta organización son privados porque el código de cada proyecto es de su cliente.
+Los repositorios de los proyectos son privados porque el código es de cada cliente. En abierto está [cuántas empresas hay en cada concello de Galicia](https://github.com/action-development/empresas-concellos-galicia), con datos del INE.
 
 ## Tecnología
 
