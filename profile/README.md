@@ -24,7 +24,7 @@ Diseñamos y desarrollamos **apps para iOS y Android**, **software a medida** y 
 - **Garantía.** 30 días tras la entrega para corregir sin coste los defectos de programación.
 - **Documentado.** El modelo de datos, las integraciones y las decisiones técnicas quedan por escrito.
 
-Los repositorios de los proyectos son privados porque el código es de cada cliente. En abierto está [cuántas empresas hay en cada concello de Galicia](https://github.com/action-development/empresas-concellos-galicia), con datos del INE, y los datos de tres estudios sobre los negocios de Vigo: [cómo son sus webs](https://actiondev.es/blog/webs-negocios-vigo), [cuántas reseñas tienen los primeros de Google Maps](https://actiondev.es/blog/cuantas-resenas-hacen-falta-google-maps) y [a cuáles recomienda la inteligencia artificial](https://actiondev.es/blog/como-aparecer-en-chatgpt).
+Los repositorios de los proyectos son privados porque el código es de cada cliente. En abierto está [cuántas empresas hay en cada concello de Galicia](https://github.com/action-development/empresas-concellos-galicia), con datos del INE, y [los datos de cuatro estudios sobre los negocios de Vigo](https://github.com/action-development/negocios-vigo-datos): [cómo son sus webs](https://actiondev.es/blog/webs-negocios-vigo), [cuáles guardan cookies sin permiso](https://actiondev.es/blog/textos-legales-obligatorios-pagina-web), [cuántas reseñas tienen los primeros de Google Maps](https://actiondev.es/blog/cuantas-resenas-hacen-falta-google-maps) y [a cuáles recomienda la inteligencia artificial](https://actiondev.es/blog/como-aparecer-en-chatgpt).
 
 ## Tecnología
 
