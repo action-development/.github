@@ -12,9 +12,9 @@ Diseñamos y desarrollamos **apps para iOS y Android**, **software a medida** y 
 
 | Servicio | Qué incluye |
 |:--|:--|
-| **Apps móviles** | Apps para iOS y Android con React Native y Expo, publicadas en App Store y Google Play. |
-| **Software a medida** | ERP, CRM, TPV, control horario, paneles internos e integraciones con los programas que ya usas. |
-| **Webs y tiendas online** | Webs a medida con Next.js, tiendas en Shopify y pagos con Redsys y las pasarelas de los bancos. |
+| **[Apps móviles](https://actiondev.es/desarrollo-de-aplicaciones-vigo)** | Apps para iOS y Android con React Native y Expo, publicadas en App Store y Google Play. |
+| **[Software a medida](https://actiondev.es/software-a-medida-vigo)** | [ERP](https://actiondev.es/erp-a-medida-vigo), [CRM](https://actiondev.es/crm-a-medida-vigo), TPV, control horario, paneles internos e integraciones con los programas que ya usas. |
+| **[Webs](https://actiondev.es/desarrollo-web-vigo) y [tiendas online](https://actiondev.es/tienda-online-vigo)** | Webs a medida con Next.js, tiendas en Shopify y pagos con Redsys y las pasarelas de los bancos. |
 
 ## Cómo trabajamos
 
